@@ -1,0 +1,2 @@
+# PostgreSQL-Database-Connectivity-with-Python-using-the-UCI-Iris-Dataset-
+This project demonstrates how to connect a PostgreSQL database with Python using a public Iris dataset from the UCI Machine Learning Repository. It uses Pandas, NumPy, Matplotlib, and Seaborn for data storage, retrieval, processing, analysisThe project includes database connectivity, SQL queries, Python code, outputs, charts, and findings
